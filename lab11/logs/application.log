@@ -1,0 +1,98 @@
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Позвонить
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Подготовить отчёт
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Сдать лабораторную
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Активная
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Готовая
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Задача выполнена: Готовая
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Купить продукты
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Выполнить
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Задача выполнена: Выполнить
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Готовая
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Задача выполнена: Готовая
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Удалить
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Удалена задача с ID e6a073bc-cb8a-4d2c-80d7-5dd69ab6944d
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Просрочена
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Добавлена задача: Старое название
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Изменена задача: Новое название
+2026-12-14 16:50:02 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:42 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:50:43 INFO  org.example.Main - Приложение To-Do List запущено
+2026-12-14 16:51:08 INFO  org.example.service.TaskService - Добавлена задача: оотт
+2026-12-14 16:51:19 INFO  org.example.service.TaskService - Удалена задача с ID 79bd86f9-e5ab-4588-90cf-97ce153e73c3
+2026-12-14 16:51:30 INFO  org.example.Main - Приложение завершает работу
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Позвонить
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Подготовить отчёт
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Сдать лабораторную
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Активная
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Готовая
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Задача выполнена: Готовая
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Купить продукты
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Выполнить
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Задача выполнена: Выполнить
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Готовая
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Задача выполнена: Готовая
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Удалить
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Удалена задача с ID e5d2ec98-dc63-48f6-89e2-c358052f4a9a
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Просрочена
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Добавлена задача: Старое название
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Изменена задача: Новое название
+2026-12-14 16:51:56 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Позвонить
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Подготовить отчёт
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Сдать лабораторную
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Активная
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Готовая
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Задача выполнена: Готовая
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Купить продукты
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Выполнить
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Задача выполнена: Выполнить
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Готовая
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Задача выполнена: Готовая
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Удалить
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Удалена задача с ID 8c832a20-98c9-4d29-b347-1b3e01803220
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Просрочена
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Добавлена задача: Старое название
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Изменена задача: Новое название
+2026-12-14 16:52:01 INFO  org.example.service.TaskService - Загружено задач: 0
